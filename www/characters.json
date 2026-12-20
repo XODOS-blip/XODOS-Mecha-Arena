@@ -1,0 +1,259 @@
+[
+ {
+  "id": "mario",
+  "name": "Mario",
+  "anims": {
+   "idle": [
+    "sprites/mario/idle_4.png",
+    "sprites/mario/idle_5.png"
+   ],
+   "run": [
+    "sprites/mario/run_16.png",
+    "sprites/mario/run_17.png",
+    "sprites/mario/run_18.png",
+    "sprites/mario/run_19.png",
+    "sprites/mario/run_20.png",
+    "sprites/mario/run_21.png"
+   ],
+   "jump": [
+    "sprites/mario/jump_37.png",
+    "sprites/mario/jump_38.png"
+   ],
+   "attack": [
+    "sprites/mario/attack_25.png",
+    "sprites/mario/attack_26.png",
+    "sprites/mario/attack_27.png"
+   ]
+  },
+  "idleH": 37,
+  "flip": false,
+  "kind": "melee",
+  "hp": 100,
+  "dmg": 8,
+  "speed": 3.2,
+  "height": 84
+ },
+ {
+  "id": "luigi",
+  "name": "Luigi",
+  "anims": {
+   "idle": [
+    "sprites/luigi/idle_2.png",
+    "sprites/luigi/idle_3.png",
+    "sprites/luigi/idle_4.png"
+   ],
+   "run": [
+    "sprites/luigi/run_26.png",
+    "sprites/luigi/run_27.png",
+    "sprites/luigi/run_28.png"
+   ],
+   "jump": [
+    "sprites/luigi/jump_26.png"
+   ],
+   "attack": [
+    "sprites/luigi/attack_22.png",
+    "sprites/luigi/attack_23.png"
+   ]
+  },
+  "idleH": 40,
+  "flip": false,
+  "kind": "melee",
+  "hp": 100,
+  "dmg": 8,
+  "speed": 3.2,
+  "height": 84
+ },
+ {
+  "id": "link",
+  "name": "Link",
+  "anims": {
+   "idle": [
+    "sprites/link/idle_0.png",
+    "sprites/link/idle_1.png",
+    "sprites/link/idle_2.png",
+    "sprites/link/idle_3.png"
+   ],
+   "run": [
+    "sprites/link/run_24.png",
+    "sprites/link/run_25.png",
+    "sprites/link/run_26.png",
+    "sprites/link/run_27.png",
+    "sprites/link/run_28.png",
+    "sprites/link/run_29.png"
+   ],
+   "jump": [
+    "sprites/link/jump_24.png"
+   ],
+   "attack": [
+    "sprites/link/attack_19.png",
+    "sprites/link/attack_20.png",
+    "sprites/link/attack_21.png",
+    "sprites/link/attack_22.png",
+    "sprites/link/attack_23.png"
+   ]
+  },
+  "idleH": 57,
+  "flip": false,
+  "kind": "melee",
+  "hp": 100,
+  "dmg": 8,
+  "speed": 3.2,
+  "height": 84
+ },
+ {
+  "id": "samus",
+  "name": "Samus",
+  "anims": {
+   "idle": [
+    "sprites/samus/idle_2.png",
+    "sprites/samus/idle_3.png"
+   ],
+   "run": [
+    "sprites/samus/run_23.png",
+    "sprites/samus/run_25.png",
+    "sprites/samus/run_26.png",
+    "sprites/samus/run_27.png"
+   ],
+   "jump": [
+    "sprites/samus/jump_8.png"
+   ],
+   "attack": [
+    "sprites/samus/attack_23.png"
+   ]
+  },
+  "idleH": 42,
+  "flip": false,
+  "kind": "ranged",
+  "hp": 100,
+  "dmg": 8,
+  "speed": 3.2,
+  "height": 84
+ },
+ {
+  "id": "megaman",
+  "name": "Mega Man",
+  "anims": {
+   "idle": [
+    "sprites/megaman/idle_1.png",
+    "sprites/megaman/idle_2.png"
+   ],
+   "run": [
+    "sprites/megaman/run_14.png",
+    "sprites/megaman/run_15.png",
+    "sprites/megaman/run_16.png",
+    "sprites/megaman/run_17.png",
+    "sprites/megaman/run_18.png",
+    "sprites/megaman/run_19.png",
+    "sprites/megaman/run_20.png",
+    "sprites/megaman/run_21.png"
+   ],
+   "jump": [
+    "sprites/megaman/jump_8.png",
+    "sprites/megaman/jump_9.png"
+   ],
+   "attack": [
+    "sprites/megaman/attack_40.png",
+    "sprites/megaman/attack_41.png",
+    "sprites/megaman/attack_42.png"
+   ]
+  },
+  "idleH": 48,
+  "flip": false,
+  "kind": "ranged",
+  "hp": 100,
+  "dmg": 8,
+  "speed": 3.2,
+  "height": 84
+ },
+ {
+  "id": "fox",
+  "name": "Fox",
+  "anims": {
+   "idle": [
+    "sprites/fox/idle_1.png",
+    "sprites/fox/idle_2.png"
+   ],
+   "run": [
+    "sprites/fox/run_6.png",
+    "sprites/fox/run_7.png",
+    "sprites/fox/run_8.png"
+   ],
+   "jump": [
+    "sprites/fox/jump_7.png"
+   ],
+   "attack": [
+    "sprites/fox/attack_0.png"
+   ]
+  },
+  "idleH": 48,
+  "flip": false,
+  "kind": "melee",
+  "hp": 100,
+  "dmg": 8,
+  "speed": 3.2,
+  "height": 84
+ },
+ {
+  "id": "mewtwo",
+  "name": "Mewtwo",
+  "anims": {
+   "idle": [
+    "sprites/mewtwo/idle_0.png",
+    "sprites/mewtwo/idle_1.png",
+    "sprites/mewtwo/idle_2.png",
+    "sprites/mewtwo/idle_3.png"
+   ],
+   "run": [
+    "sprites/mewtwo/run_28.png",
+    "sprites/mewtwo/run_29.png",
+    "sprites/mewtwo/run_30.png",
+    "sprites/mewtwo/run_31.png"
+   ],
+   "jump": [
+    "sprites/mewtwo/jump_40.png",
+    "sprites/mewtwo/jump_41.png"
+   ],
+   "attack": [
+    "sprites/mewtwo/attack_44.png",
+    "sprites/mewtwo/attack_45.png"
+   ]
+  },
+  "idleH": 59,
+  "flip": false,
+  "kind": "ranged",
+  "hp": 100,
+  "dmg": 8,
+  "speed": 3.2,
+  "height": 84
+ },
+ {
+  "id": "masterhand",
+  "name": "Master Hand",
+  "anims": {
+   "idle": [
+    "sprites/masterhand/idle_0.png",
+    "sprites/masterhand/idle_3.png",
+    "sprites/masterhand/idle_8.png"
+   ],
+   "run": [
+    "sprites/masterhand/run_0.png",
+    "sprites/masterhand/run_3.png",
+    "sprites/masterhand/run_8.png"
+   ],
+   "jump": [
+    "sprites/masterhand/jump_0.png"
+   ],
+   "attack": [
+    "sprites/masterhand/attack_6.png",
+    "sprites/masterhand/attack_7.png"
+   ]
+  },
+  "idleH": 37,
+  "flip": false,
+  "kind": "melee",
+  "hp": 140,
+  "dmg": 14,
+  "speed": 2.6,
+  "height": 130
+ }
+]

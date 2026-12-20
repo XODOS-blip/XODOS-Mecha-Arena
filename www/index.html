@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>XODOS Mecha Arena</title>
+<style>
+html,body{margin:0;height:100%;background:#0b0d14;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;font-family:sans-serif}
+#wrap{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
+canvas{image-rendering:pixelated;background:#141a2b;max-width:100%;max-height:100%}
+.btn{position:fixed;width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,.18);border:2px solid rgba(255,255,255,.4);color:#fff;font-size:24px;display:none;align-items:center;justify-content:center}
+.btn.on{background:rgba(255,200,0,.45)}
+.p2 .btn.p2b{display:flex}
+body.touch .btn.p1b{display:flex}
+#l1{left:14px;bottom:18px}#r1{left:92px;bottom:18px}#j1{left:50px;bottom:88px}#a1{right:18px;bottom:30px;width:78px;height:78px}
+#l2{left:14px;top:14px}#r2{left:92px;top:14px}#j2{right:92px;top:14px}#a2{right:18px;top:14px}
+</style></head><body>
+<div id="wrap"><canvas id="c" width="800" height="450"></canvas></div>
+<div class="btn p1b" id="l1" data-k="l1">◀</div><div class="btn p1b" id="r1" data-k="r1">▶</div>
+<div class="btn p1b" id="j1" data-k="j1">▲</div><div class="btn p1b" id="a1" data-k="a1">⚔</div>
+<div class="btn p2b" id="l2" data-k="l2">◀</div><div class="btn p2b" id="r2" data-k="r2">▶</div>
+<div class="btn p2b" id="j2" data-k="j2">▲</div><div class="btn p2b" id="a2" data-k="a2">⚔</div>
+<script src="game.js"></script></body></html>
